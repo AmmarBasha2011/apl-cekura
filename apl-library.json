@@ -1,0 +1,20 @@
+{
+  "name": "cekura",
+  "package": "cekura",
+  "version": "1.0.0",
+  "title": "مكتبة cekura للغة APL",
+  "description": "مكتبة cekura للغة APL. كلمات عربية للغة APL تلف حزمة cekura.",
+  "entry": "cekura_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cekura"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cekura"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cekura"
+}
